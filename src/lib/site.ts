@@ -26,6 +26,18 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "vancouver-cafe-renovation-moving-pickup-counter",
+  "title": "Moving the pickup counter in a Vancouver café? Look up first",
+  "description": "A Robson Street café photo shows why the ceiling above the old pickup spot belongs in your renovation quote.",
+  "excerpt": "The line for coffee keeps backing up to the door. Try a new pickup spot with tape and a paper sign, then check what the move leaves behind in the ceiling.",
+  "image": "/projects/mason-oct26-batch3/robson-street-cafe-tbar/photo-2.webp",
+  "imageAlt": "Open T-bar ceiling grid, silver ductwork and a drywall bulkhead at a Robson Street café in Vancouver. Archive photo supplied by Mason McKenzie / Rambo Wall & Ceiling Limited.",
+  "category": "Commercial Renovations",
+  "date": "2026-12-14T10:53:31-07:00",
+  "readMinutes": 2,
+  "location": "Vancouver, BC"
+},
+{
   "slug": "nicola-wealth-stretch-fabric-acoustic-wall",
   "title": "Nicola Wealth’s new Vancouver office gets a full-length stretch-fabric acoustic wall",
   "description": "Rambo Wall & Ceiling Limited installed a full-length stretch-fabric acoustic wall at Nicola Wealth’s new office at 2488 Granville Street in Vancouver. The project photos show the wall as the backing goes in and the fabric face takes shape across the room.",

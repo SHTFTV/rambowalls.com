@@ -11,6 +11,66 @@ export type BlogContent = {
 };
 
 export const BLOG_CONTENT: Record<string, BlogContent> = {
+"vancouver-cafe-renovation-moving-pickup-counter": {
+  "intro": "It’s 8:15 on a wet Vancouver morning. Two people are waiting for lattes, a courier is asking about an order and the next customer can’t tell where the line starts. Someone suggests moving pickup to the window end of the counter. How much work would that take?",
+  "sections": [
+    {
+      "heading": "Try the morning rush with a paper sign",
+      "paragraphs": [
+        "Before you order new millwork, tape out the proposed pickup spot and put a paper sign where customers would see it. Have one person walk in to order, another collect two drinks and a third wait with a delivery bag. Have the barista pass a cup across the counter.",
+        "Watch where everyone stops. If the courier steps back into the line to read the order labels, try turning the shelf. If the barista has to cross behind the till for every drink, try moving the handoff closer to the espresso machine."
+      ]
+    },
+    {
+      "heading": "Follow the old sign up to the ceiling",
+      "paragraphs": [
+        "On the right side of Rambo’s archive photo from Robson Street, the metal ceiling grid meets a drywall edge. Silver ducts cross several of the open spaces overhead. Once the tiles go in, most of that work disappears from view.",
+        "Now picture that ceiling in the café from our morning rush example. The pickup sign is screwed to a boxed-in strip of drywall, called a bulkhead. A light shines down through a tile over the shelf.",
+        "Take down the sign and you may find screw holes and a clean rectangle where the paint hasn’t faded. Move the light and you’re left with a tile that has a hole in the wrong place. Both repairs are at the end of the counter you’re leaving behind."
+      ]
+    },
+    {
+      "heading": "Ask for two prices on the same sketch",
+      "paragraphs": [
+        "Mark both pickup spots on one plan. Take a wide photo from the doorway that shows the counter and ceiling together. Ask for two prices, each including the cost of patching the old sign holes and painting the bulkhead face from corner to corner."
+      ],
+      "list": [
+        "Keep the existing light. Use a sign on the new pickup shelf and leave the ceiling grid and tiles in place.",
+        "Move the light over the new shelf. Show the electrician’s work separately and include a matching tile for the old opening. If a match is unavailable, price a full row of tiles as an option."
+      ]
+    },
+    {
+      "heading": "Check the view from the front door",
+      "paragraphs": [
+        "Stand where a first-time customer would pause. Can they see where to order and where to collect a drink? From that same spot, you can point out exactly where you want the new paint or tile to stop. Put that line on the sketch so both quotes cover the same finish."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What if the café has spare ceiling tiles?",
+      "a": "Ask the building manager for a spare and compare it beside the existing tiles under the café lights. Check the edge profile, surface pattern and colour. A spare from the original installation may look brighter than the tiles that have been in the room for years."
+    },
+    {
+      "q": "What should I send Rambo for a Vancouver commercial renovation quote?",
+      "a": "Send the site address, your marked-up sketch and the doorway photo. Include a close-up of the old sign and light, a ceiling plan if you have one and the hours the café can make the space available."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "See all three Robson Street café ceiling photos",
+      "href": "/project/robson-street-cafe-tbar"
+    },
+    {
+      "label": "Plan walls and ceilings for a Metro Vancouver tenant improvement",
+      "href": "/blog/metro-vancouver-tenant-improvements-walls-ceilings-planning"
+    },
+    {
+      "label": "Explore Rambo’s commercial work in Vancouver",
+      "href": "/locations/vancouver"
+    }
+  ]
+},
 "nicola-wealth-stretch-fabric-acoustic-wall": {
   "intro": "Rambo Wall & Ceiling Limited installed a full-length stretch-fabric acoustic wall at Nicola Wealth’s new office at 2488 Granville Street in Vancouver. The project photos show the wall as the backing goes in and the fabric face takes shape across the room.",
   "sections": [

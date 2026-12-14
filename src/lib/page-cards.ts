@@ -1,5 +1,9 @@
 // Generated route-specific social cards. Source: scripts/build-page-cards.mjs.
 export const PAGE_CARDS = {
+"/blog/vancouver-cafe-renovation-moving-pickup-counter": {
+  "image": "https://www.rambowalls.com/projects/mason-oct26-batch3/robson-street-cafe-tbar/share.jpg",
+  "alt": "Robson Street café T-bar installation in Vancouver. Archive photo supplied by Mason McKenzie / Rambo Wall & Ceiling Limited."
+},
 "/blog/acoustic-ceiling-baffles-vancouver-room-echo":{"image":"https://www.rambowalls.com/project-media/teck-cassette-baffles-share.jpg","alt":"Cassette baffles at Bentall 5 in Vancouver. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited."},
 "/blog/cascades-casino-delta-tbar-ceiling":{"image": "https://www.rambowalls.com/projects/nov2-ceilings/cascades-share.jpg", "alt": "Patterned T-bar ceiling above the casino floor during fit-out at Cascades Casino Delta. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited. Supplied November 1, 2026; installation date not confirmed."},
 "/blog/surrey-packing-warehouse-tbar-installation":{"image": "https://www.rambowalls.com/projects/nov2-ceilings/surrey-share.jpg", "alt": "Open T-bar grid and installation lift at a Surrey packing warehouse. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited. Supplied November 1, 2026; installation date not confirmed."},
