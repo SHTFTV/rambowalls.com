@@ -26,6 +26,18 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "measure-photograph-before-baffle-or-feature-wall",
+  "title": "What to measure and photograph before asking about a baffle or feature wall",
+  "description": "Ceiling height, a doorway you must keep, and what is already on the wall: the records to send before an installer prices a baffle or feature wall.",
+  "excerpt": "Ceiling height, a doorway you must keep, and what is already on the wall: the records to send before an installer prices a baffle or feature wall.",
+  "image": "/guides/measure-before-baffle/record-the-room-hero.png",
+  "imageAlt": "Original Rambo planning diagram, in the same graphic pattern as the site’s T-bar planning diagrams. It lists ceiling height, a doorway to keep, and what is already on the wall. Site graphic, not a customer project photograph and not a scaled construction detail.",
+  "category": "Planning Guide",
+  "date": "2026-12-15T20:00:00.000Z",
+  "readMinutes": 3,
+  "location": "Greater Vancouver, BC"
+},
+{
   "slug": "acoustic-ceiling-baffles-vancouver-room-echo",
   "title": "Acoustic ceiling baffles for Vancouver offices: start with the room’s echo",
   "description": "What to listen for, what a product test can tell you and what to mark on the ceiling plan before pricing baffles.",

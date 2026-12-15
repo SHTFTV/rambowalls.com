@@ -11,6 +11,68 @@ export type BlogContent = {
 };
 
 export const BLOG_CONTENT: Record<string, BlogContent> = {
+"measure-photograph-before-baffle-or-feature-wall": {
+  "intro": "A baffle or a feature wall is easier to discuss when the room is already on record. Ceiling height, a doorway that has to stay, and what is already on the wall change the questions an installer can answer. Send those records with the enquiry. These are questions for the installer. They are not instructions for electrical work, structural changes, or deciding whether a wall carries a load.",
+  "sections": [
+    {
+      "heading": "Record the ceiling height in this room",
+      "paragraphs": [
+        "Measure from the finished floor to the ceiling, and photograph the tape in the frame so the number stays with the place you measured. If the ceiling is not one flat plane, also measure the lowest point you can see, such as a beam, bulkhead, soffit or slope, and photograph that point.",
+        "Ask the installer which heights they need before they talk about baffles or a tall feature. Use the numbers from this room. A dimension from another project, or from a product photograph, does not describe the space you are asking about."
+      ],
+      "photo": {
+        "src": "/guides/measure-before-baffle/record-the-room.png",
+        "alt": "Original Rambo planning diagram with three records: ceiling height, a doorway to keep, and what is already on the wall.",
+        "caption": "Original Rambo planning diagram, drawn in the same graphic pattern as the site’s T-bar planning diagrams. It lists what to record before an enquiry. It is a site graphic, not a photograph of a customer project, and it is not a scaled construction detail."
+      }
+    },
+    {
+      "heading": "Photograph a doorway you must keep",
+      "paragraphs": [
+        "If a door, an opening, or a path through the room has to remain, say so in the first message. Photograph the opening from both sides. Include the frame and the floor, and note whether the door swings into the area where the baffle or feature wall would sit.",
+        "Ask the installer how that opening should appear on the layout they are pricing. The photographs describe the opening you need to keep. They are not a method for moving, widening, or supporting it."
+      ]
+    },
+    {
+      "heading": "Show what is already on the wall",
+      "paragraphs": [
+        "Photograph the whole wall, then the things attached to it: switches, outlets, thermostats, cabinets, mirrors, rails, or finishes you want to keep. Name what you can see. Leave covers in place.",
+        "Mark anything that must stay, either in the photo or in a short note. Ask the installer which of those items their scope can work around, and which questions belong with the people who own them. Wiring, plumbing, and whether a wall is load-bearing stay with the qualified people responsible for that work."
+      ]
+    },
+    {
+      "heading": "Send the installer one clear package",
+      "paragraphs": [
+        "Include the city or neighbourhood, how the room is used, the photographs, the ceiling heights you measured, and which doorway and wall items must stay. If a designer has a sketch, send it and say what is still undecided.",
+        "Call or text Mason at 778-773-2790, or email rambowallceiling@gmail.com. Rambo can discuss the installation questions for a baffle or feature wall in Greater Vancouver. The photographs start that conversation. They do not establish a product, an acoustic result, or a construction detail for a specific job."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should the enquiry include dimensions from a similar project?",
+      "a": "No. Send the heights and photographs from the room you are asking about. Another job’s dimensions do not stand in for this room, and this article does not publish a sample room as a real project."
+    },
+    {
+      "q": "Will these photos show whether the wall is load-bearing, or whether an outlet can move?",
+      "a": "No. The photos describe what is visible. Electrical, structural, and load-bearing decisions belong with the qualified people responsible for that work. Ask the installer which records they need, and leave those decisions with the right parties."
+    },
+    {
+      "q": "What should the first message include?",
+      "a": "The room’s use, the ceiling heights with the photos that show where you measured, any doorway that must stay, and what is already on the wall that must stay. Add your city and how to reach you."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Rambo acoustic ceiling services",
+      "href": "/acoustic-ceiling-contractors"
+    },
+    {
+      "label": "Acoustic ceiling baffles: start with the room’s echo",
+      "href": "/blog/acoustic-ceiling-baffles-vancouver-room-echo"
+    }
+  ]
+},
 "acoustic-ceiling-baffles-vancouver-room-echo": {
   "intro": "In an open office, a conversation can be easy to hear at the table and still leave a wash of sound across the room. Suspended acoustic baffles give designers a way to add sound-absorbing surfaces while keeping parts of the overhead structure visible. The first question for a Greater Vancouver tenant improvement is where listeners are struggling and what they are hearing.",
   "sections": [
