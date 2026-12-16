@@ -29,8 +29,8 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "twitter:image", content: pageCard(`/blog/${params.slug}`).image },
         { property: "og:image:alt", content: pageCard(`/blog/${params.slug}`).alt },
         { property: "og:image:type", content: "image/jpeg" },
-        { property: "og:image:width", content: "1200" },
-        { property: "og:image:height", content: "630" },
+        { property: "og:image:width", content: params.slug === "the-hive-langley-drywall-installation-finishing" ? "2000" : "1200" },
+        { property: "og:image:height", content: params.slug === "the-hive-langley-drywall-installation-finishing" ? "1126" : "630" },
         { property: "og:site_name", content: "Rambo Walls & Ceilings" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: post.title },
@@ -191,7 +191,7 @@ function BlogPostPage() {
 
           {post.slug==="tbar-ceiling-planning-height-access-fire-seismic" ? <aside aria-label="Industry Army Marketing advertisement" className="border-y border-border py-4"><p className="text-xs font-semibold tracking-wider text-muted-foreground">ADVERTISEMENT · INDUSTRY ARMY MARKETING</p><p className="mt-2 text-sm">Marketing for trade businesses. <a className="underline" href="https://www.industryarmymarketing.com/">Explore IAM →</a></p><p className="mt-1 text-xs text-muted-foreground">Ceiling project enquiries go to Mason through the Rambo contact card.</p></aside> : null}
 
-          {content.relatedLinks?.length ? <nav aria-label="Related services and projects" className="rounded-lg border border-border bg-card p-6"><h2 className="text-2xl">Plan a similar ceiling</h2><ul className="mt-4 space-y-3">{content.relatedLinks.map(link=><li key={link.href}><a className="underline" href={link.href}>{link.label} →</a></li>)}</ul></nav> : null}
+          {content.relatedLinks?.length ? <nav aria-label="Related services and projects" className="rounded-lg border border-border bg-card p-6"><h2 className="text-2xl">{post.slug === "the-hive-langley-drywall-installation-finishing" ? "Plan a drywall project" : "Plan a similar ceiling"}</h2><ul className="mt-4 space-y-3">{content.relatedLinks.map(link=><li key={link.href}><a className="underline" href={link.href}>{link.label} →</a></li>)}</ul></nav> : null}
           {content.sources?.length ? <section aria-label="Article sources"><h2 className="text-3xl">Sources</h2><ul className="mt-4 space-y-3">{content.sources.map(source => <li key={source.href}><a className="underline" href={source.href} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>)}</ul></section> : null}
           <section
             className="rounded-lg border border-border bg-card p-6"

@@ -26,6 +26,18 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "the-hive-langley-drywall-installation-finishing",
+  "title": "Drywall installation and finishing at The Hive in Langley",
+  "description": "See eight progress photos of Rambo’s drywall installation and finishing at The Hive in Langley, from the arched corridor to the curved wall recess.",
+  "excerpt": "See eight progress photos of Rambo’s drywall installation and finishing at The Hive in Langley, from the arched corridor to the curved wall recess.",
+  "image": "/projects/hive-langley/curved-recess.jpg",
+  "imageAlt": "Broad recessed wall with two rounded upper corners at The Hive in Langley. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited.",
+  "category": "Project Update",
+  "date": "2026-12-16T22:47:57.910Z",
+  "readMinutes": 11,
+  "location": "Langley, BC"
+},
+{
   "slug": "compare-t-bar-ceiling-quotes-vancouver-office",
   "title": "How to compare two T-bar ceiling quotes for a Vancouver office",
   "description": "Use a room-by-room example to compare ceiling tile replacement, grid reuse, after-hours work and spare panels in two Vancouver office quotes.",

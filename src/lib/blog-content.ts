@@ -11,6 +11,157 @@ export type BlogContent = {
 };
 
 export const BLOG_CONTENT: Record<string, BlogContent> = {
+"the-hive-langley-drywall-installation-finishing": {
+  "intro": "Look through the arch at the entrance to the corridor and you can see another arch at the far end of the hall. Stand beside the same wall and the detail that catches your eye is the narrow strip of drywall running around the inside of the opening. Mason McKenzie sent us eight photographs from The Hive in Langley on December 16. They show our drywall installation and finishing work at a stage when you can still see how the walls come together. Follow the openings through the gallery, then look up at the ceiling.",
+  "sections": [
+    {
+      "heading": "Two different ways to turn a corner",
+      "paragraphs": [
+        "The broad curve in the lead photograph frames a recessed wall. Follow the left edge up from the floor. It rises straight, bends through a rounded corner and continues horizontally across the top. On the other side it turns down again. The long flat stretch between the two bends gives the recess a very different shape from the arch over the hall.",
+        "Look a little deeper into that recess. There is a second line where the inside surface meets the back wall. Both lines are visible from the side. The distance between them gives you a sense of the depth of the return, the short surface that connects the front of the wall to the back of the recess.",
+        "That short surface deserves its own place on a drawing. Suppose the front face is painted one colour and the back wall another. Where does the colour change? A painter could carry the front colour into the opening or bring the back colour forward. A small section through the edge, shaded to show each colour, answers the question for every corner at once.",
+        "The second wide photograph gives you a useful comparison. A line of square openings sits across from the rounded detail. You can follow a straight edge right up to the head of each opening. Look across to the curve and try to pick the exact point where the vertical line starts to bend. That transition is one of the places we pay attention to when we look at a shaped opening."
+      ],
+      "photo": {
+        "src": "/projects/hive-langley/partitions.jpg",
+        "alt": "Square openings opposite a curved drywall return at The Hive in Langley.",
+        "caption": "Square openings opposite a curved drywall return. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+      }
+    },
+    {
+      "heading": "Looking down the hall through two arches",
+      "paragraphs": [
+        "The photograph with the yellow fan has the longest view in the set. The nearer arch occupies almost the entire frame. A smaller curve appears in the distance, surrounded by the straight edges of the corridor. If you only saw a close view of the first opening, you would miss how often someone walking the hall will see the two shapes together.",
+        "A front view answers one question about an arch. Does the outline look right against the wall around it? Walk a few steps to one side and you get a much better look at the underside. You can now see the width of the return, the line at the back edge and the way the curved portion runs into each straight side.",
+        "For anyone planning a similar detail, start with the clear width you want at the bottom. Mark the height where the sides begin to curve and the height at the centre. Include the depth of the finished wall. Two openings with identical outlines on an elevation can feel quite different when one passes through a much deeper wall.",
+        "A useful way to settle a design question is to draw the proposed curve at full size on a temporary surface. Stand at the point where people will first see it. A few centimetres of straight wall above a curve can look generous on a small drawing and very tight from the entrance. That is an easy conversation to have while the line is still in pencil."
+      ]
+    },
+    {
+      "heading": "The white bands across the board",
+      "paragraphs": [
+        "Inside the small room with the loose cable on the floor, a broad white band runs across the walls. Smaller marks form rows above and below it. You can see the same pattern overhead. These are familiar sights during joint finishing. The long runs show where adjacent boards meet and the individual spots mark fastener locations being covered.",
+        "At a joint, the finisher has a little more to deal with than the line between two sheets. There is the reinforcing tape, the compound that holds it and the material used to blend the joint into the face of the board. A very narrow strip of material can leave an abrupt change in the surface. Spreading that change over a wider area makes it less visible.",
+        "Board edges also explain some of the variation you see on a job. The long edges of many drywall panels have a shallow taper that makes room for tape and compound. Where two square ends meet, there is less room to bury the treatment. A finisher may need more width to make that transition gradual. The width of a white band alone tells you very little about the final appearance.",
+        "Look at the inside corner of the room. The horizontal run ends there and the work continues vertically. Light falling on one wall can leave the adjacent face in shadow. Walking around the room lets you see each face in turn. A single picture taken from the doorway tends to favour whichever wall catches the light."
+      ]
+    },
+    {
+      "heading": "What the doorway hides",
+      "paragraphs": [
+        "Compare the bright room with the photograph looking into the darker opening. In the bright room you can follow a seam from one side to the other and pick out individual fastener marks. In the darker room much of the overhead work disappears into shadow. Both pictures belong to the same progress update. The exposure makes them difficult to compare.",
+        "For a site record we like a view from far enough back to include the full opening. It places the room in relation to the hall and shows how much wall is left above the head. A second picture taken just inside the room can pick up the back of the doorway, which is almost entirely hidden from the corridor.",
+        "That reverse view matters when the two sides receive different treatments. A corridor might have a continuous painted wall while a room has trim around its entrance. The drawing for the corridor can be perfectly clear and still leave us wondering how far to finish the room side. A marked photograph from each direction makes the question easy to answer.",
+        "You can see exposed metal around several openings in this set. A photograph records the edge as it appeared that day. The door schedule and detail drawings tell the crew what eventually meets it. We would want those documents before pricing a row of openings on another job, even if every one of them looked the same from the hall."
+      ]
+    },
+    {
+      "heading": "Where the ceiling changes from room to room",
+      "paragraphs": [
+        "In the first small room, the board continues overhead. Several dark openings interrupt the ceiling surface. Through another doorway you can see round ductwork and lines running below a partially covered area. Further along the hall there is a long exposed run above the walls. Each photograph gives you a little more information about the space above eye level.",
+        "When we look at a ceiling plan, one of the first things we want to find is the line where a boarded area ends. Imagine a small room opening into a corridor. The ceiling in the room runs flat to the doorway. Does it stop against the inside face of the partition, carry through the opening or turn up to meet a higher surface? Each answer changes the edges we need to finish.",
+        "A plan viewed from above can hide the height of that last vertical piece. A section drawn across the doorway shows it clearly. On a takeoff we can then count the flat area overhead, measure the vertical face and include the length of the outside edge. A short drop running the length of a hall can add quite a bit of finishing work.",
+        "The openings in the small room are good reminders to keep the latest layout close at hand. If a fixture moves after boarding, someone has to deal with the original hole as well as the new location. A photo with the old opening circled and the revised drawing reference beside it gives the crew a clear record of what needs attention."
+      ]
+    },
+    {
+      "heading": "Making room for a finishing pass",
+      "paragraphs": [
+        "One doorway in Mason’s set frames a stack of flat packages. Another has cartons and loose material just inside. Farther down the corridor a ladder stands beneath the overhead work. These everyday details are useful to a crew planning its next visit. A room can have every sheet in place and still have very little space to work along a wall.",
+        "Picture the horizontal joint behind a stack of material. To draw a knife along that run, a finisher needs room to move alongside it and enough space to see the surface from an angle. Reaching a small section over the top of a stack interrupts that movement. Moving the material once, before the pass, can save several people from working around it.",
+        "For a row of small rooms we find it useful to agree on a storage area and identify which room comes next. A delivery that fits comfortably in the largest room might also occupy the only space where a crew can set up for the next ceiling. A quick look at the next two work areas helps the site team choose where to put it.",
+        "Drying time affects the sequence too. A coat that looks pale at the edges may still hold moisture through the thicker part of a joint. The product in use and the conditions in the room influence when the surface can take another coat. We would check those conditions on site before promising a return time from a photograph."
+      ]
+    },
+    {
+      "heading": "How light travels across a finished wall",
+      "paragraphs": [
+        "Look again at the corridor, this time along the wall on the right. The long view puts several joints in the same sightline. A light close to that wall can send a shadow a surprisingly long way across it. A light near the middle of a small room falls across the surface at a different angle. The same finishing detail can look quite different in the two settings.",
+        "The CGC Construction Handbook explains how the intended decoration and the light hitting a surface influence the choice of drywall finish. We want to know about a strip of light tucked close to a wall, a glossy coating or a large window at the end of a long run while we are discussing the work. Each can affect what the customer will see.",
+        "Primer has a separate job here. The face paper and the dried joint compound can take up paint differently. An appropriate drywall primer helps even out that difference. If there is a raised edge in the surface, the crew still needs to address the edge. Putting more colour over it can leave the same shadow in exactly the same spot.",
+        "For a curved recess, a useful sample includes a little of the straight face, a bend and part of the inside return. Carry the proposed paint around the corner. Look at it from across the room and again as you walk past. The highlight will move around the curve with you. That movement is hard to judge from a flat colour chip held against the front face."
+      ]
+    },
+    {
+      "heading": "What we would photograph on the next visit",
+      "paragraphs": [
+        "The first picture we would repeat is the view through the arches. The near opening gives us a natural frame. Keeping the far opening in the same position makes it much easier to compare the two visits. A photograph from the opposite end would add the faces that are hidden in this set.",
+        "At the broad recess we would take one photograph square to the back wall and one looking along the return. We would include the top edge in both. That pair would show how the two rounded corners relate to one another and give a close view of the surface between the front edge and the back wall.",
+        "Inside the smaller rooms we would turn around after walking in. That gives us the wall above the door, both top corners and the last section of ceiling. Those are easy areas to leave out of a photo record because the person holding the camera usually stands directly underneath them.",
+        "For now, these eight views document drywall installation and finishing in progress at The Hive. Our favourite detail is still the glimpse of the second arch through the first. It takes one photograph to show why the shape of an opening matters all the way down the hall."
+      ]
+    },
+    {
+      "heading": "Sending us a similar Langley project",
+      "paragraphs": [
+        "If a detail here looks like something on your plans, send us the photograph that comes closest and tell us what you would change. For example, you might like the long flat top on the recess but need a deeper return to accommodate shelving. That one sentence tells us which part of the picture to use as a reference.",
+        "Include a floor plan with the openings marked, the elevation that shows their shape and a section where the wall changes depth. For an existing space, a photograph from each end of the room helps us understand access. If the finish schedule is still being decided, flag the walls that will get special lighting or a different coating. We can identify the questions that affect the price before the design is settled."
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/projects/hive-langley/arches.jpg",
+      "alt": "Two arched openings aligned down the corridor at The Hive in Langley.",
+      "caption": "Two arched openings aligned down the corridor. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    },
+    {
+      "src": "/projects/hive-langley/hall.jpg",
+      "alt": "Ladder beneath exposed services in the hall at The Hive in Langley.",
+      "caption": "Ladder beneath exposed services in the hall. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    },
+    {
+      "src": "/projects/hive-langley/board.jpg",
+      "alt": "Joint treatment on the walls and boarded ceiling of a small room at The Hive in Langley.",
+      "caption": "Joint treatment on the walls and boarded ceiling of a small room. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    },
+    {
+      "src": "/projects/hive-langley/opening.jpg",
+      "alt": "View into a shaded room with fastener patches on the back wall at The Hive in Langley.",
+      "caption": "View into a shaded room with fastener patches on the back wall. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    },
+    {
+      "src": "/projects/hive-langley/services.jpg",
+      "alt": "Round duct and cartons visible through a square opening at The Hive in Langley.",
+      "caption": "Round duct and cartons visible through a square opening. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    },
+    {
+      "src": "/projects/hive-langley/materials.jpg",
+      "alt": "Stacked materials inside a framed doorway at The Hive in Langley.",
+      "caption": "Stacked materials inside a framed doorway. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What work is Rambo showing at The Hive?",
+      "a": "These eight photographs show drywall installation and finishing in Langley, BC, including the arched corridor openings and a wide recess with rounded corners."
+    },
+    {
+      "q": "Is the drywall ready for paint in these photographs?",
+      "a": "The photographs show work in progress. Readiness for primer needs a site review against the specified finish."
+    },
+    {
+      "q": "Who took the photos?",
+      "a": "Mason McKenzie / Rambo Wall & Ceiling Limited supplied the December 16, 2026 project photographs."
+    }
+  ],
+  "sources": [
+    {
+      "label": "CGC Construction Handbook, Chapter 5, Finishing Drywall Systems",
+      "href": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-ch05-finishing-drywall-systems-can-en.pdf"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Commercial drywall services",
+      "href": "/commercial-drywall-contractor-lower-mainland"
+    },
+    {
+      "label": "More Rambo projects",
+      "href": "/projects"
+    }
+  ]
+},
 "compare-t-bar-ceiling-quotes-vancouver-office": {
   "intro": "Two contractors walk through the same office. One sends a price for replacing 24 stained ceiling tiles. The other prices a new ceiling across reception. Both quotes say “T-bar ceiling work” at the top. Before you compare the totals, ask each contractor where the work stops.",
   "sections": [

@@ -1,5 +1,9 @@
 // Generated route-specific social cards. Source: scripts/build-page-cards.mjs.
 export const PAGE_CARDS = {
+"/blog/the-hive-langley-drywall-installation-finishing": {
+  "image": "https://www.rambowalls.com/projects/hive-langley/curved-recess.jpg",
+  "alt": "Broad recessed wall with two rounded upper corners at The Hive in Langley. Photo by Mason McKenzie / Rambo Wall & Ceiling Limited."
+},
 "/blog/compare-t-bar-ceiling-quotes-vancouver-office": {"image":"https://www.rambowalls.com/project-media/vancouver-commercial-tbar-grid.jpg","alt":"Open T-bar ceiling grid in a Vancouver commercial interior. Archive photo by Mason McKenzie / Rambo Wall & Ceiling Limited."},
 "/blog/measure-photograph-before-baffle-or-feature-wall":{"image":"https://www.rambowalls.com/og/pages/post-measure-photograph-before-baffle-or-feature-wall.jpg","alt":"Original Rambo planning diagram: measure ceiling height, a doorway to keep, and what is already on the wall before asking about a baffle or feature wall. Site graphic, not a customer project photograph."},
 "/blog/acoustic-ceiling-baffles-vancouver-room-echo":{"image":"https://www.rambowalls.com/project-media/teck-cassette-baffles-share.jpg","alt":"Cassette baffles at Bentall 5 in Vancouver. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited."},

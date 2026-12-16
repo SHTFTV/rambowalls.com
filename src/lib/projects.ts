@@ -526,6 +526,96 @@ const REPEATED_GALLERY_SOURCES = new Set([
 const seenGallerySources = new Set<string>();
 
 export const PROJECT_PHOTOS: ProjectPhoto[] = [
+
+  {
+    "title": "Joint treatment on the walls and boarded ceiling of a small room",
+    "src": "/projects/hive-langley/board.jpg",
+    "alt": "Joint treatment on the walls and boarded ceiling of a small room at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Round duct and cartons visible through a square opening",
+    "src": "/projects/hive-langley/services.jpg",
+    "alt": "Round duct and cartons visible through a square opening at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "View into a shaded room with fastener patches on the back wall",
+    "src": "/projects/hive-langley/opening.jpg",
+    "alt": "View into a shaded room with fastener patches on the back wall at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Two arched openings aligned down the corridor",
+    "src": "/projects/hive-langley/arches.jpg",
+    "alt": "Two arched openings aligned down the corridor at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Stacked materials inside a framed doorway",
+    "src": "/projects/hive-langley/materials.jpg",
+    "alt": "Stacked materials inside a framed doorway at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Ladder beneath exposed services in the hall",
+    "src": "/projects/hive-langley/hall.jpg",
+    "alt": "Ladder beneath exposed services in the hall at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Square openings opposite a curved drywall return",
+    "src": "/projects/hive-langley/partitions.jpg",
+    "alt": "Square openings opposite a curved drywall return at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  },
+  {
+    "title": "Broad recessed wall with two rounded upper corners",
+    "src": "/projects/hive-langley/curved-recess.jpg",
+    "alt": "Broad recessed wall with two rounded upper corners at The Hive in Langley.",
+    "category": "Steel stud framing & interiors",
+    "project": "The Hive",
+    "location": "Langley, BC",
+    "date": "2026-12-16",
+    "projectUrl": "/blog/the-hive-langley-drywall-installation-finishing",
+    "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
+  }
+,
   ...batch3.flatMap(p=>p.photos.map(photo=>({...photo,category:p.category as ProjectCategory,project:p.title,title:p.title,location:p.location,projectUrl:`/project/${p.slug}`}))),
   ...OCTOBER_21_PROJECT_PHOTOS,
   ...RECENT_PROJECT_PHOTOS,
@@ -537,3 +627,4 @@ export const PROJECT_PHOTOS: ProjectPhoto[] = [
   seenGallerySources.add(photo.src);
   return true;
 });
+
