@@ -26,6 +26,18 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "compare-t-bar-ceiling-quotes-vancouver-office",
+  "title": "How to compare two T-bar ceiling quotes for a Vancouver office",
+  "description": "Use a room-by-room example to compare ceiling tile replacement, grid reuse, after-hours work and spare panels in two Vancouver office quotes.",
+  "excerpt": "Use a room-by-room example to compare ceiling tile replacement, grid reuse, after-hours work and spare panels in two Vancouver office quotes.",
+  "image": "/project-media/vancouver-commercial-tbar-grid.jpg",
+  "imageAlt": "Open T-bar ceiling grid in a Vancouver commercial interior. Archive photo by Mason McKenzie / Rambo Wall & Ceiling Limited.",
+  "category": "Planning Guide",
+  "date": "2026-12-16T20:56:03Z",
+  "readMinutes": 3,
+  "location": "Vancouver, BC"
+},
+{
   "slug": "measure-photograph-before-baffle-or-feature-wall",
   "title": "What to measure and photograph before asking about a baffle or feature wall",
   "description": "Ceiling height, a doorway you must keep, and what is already on the wall: the records to send before an installer prices a baffle or feature wall.",

@@ -1,5 +1,6 @@
 // Generated route-specific social cards. Source: scripts/build-page-cards.mjs.
 export const PAGE_CARDS = {
+"/blog/compare-t-bar-ceiling-quotes-vancouver-office": {"image":"https://www.rambowalls.com/project-media/vancouver-commercial-tbar-grid.jpg","alt":"Open T-bar ceiling grid in a Vancouver commercial interior. Archive photo by Mason McKenzie / Rambo Wall & Ceiling Limited."},
 "/blog/measure-photograph-before-baffle-or-feature-wall":{"image":"https://www.rambowalls.com/og/pages/post-measure-photograph-before-baffle-or-feature-wall.jpg","alt":"Original Rambo planning diagram: measure ceiling height, a doorway to keep, and what is already on the wall before asking about a baffle or feature wall. Site graphic, not a customer project photograph."},
 "/blog/acoustic-ceiling-baffles-vancouver-room-echo":{"image":"https://www.rambowalls.com/project-media/teck-cassette-baffles-share.jpg","alt":"Cassette baffles at Bentall 5 in Vancouver. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited."},
 "/blog/cascades-casino-delta-tbar-ceiling":{"image": "https://www.rambowalls.com/projects/nov2-ceilings/cascades-share.jpg", "alt": "Patterned T-bar ceiling above the casino floor during fit-out at Cascades Casino Delta. Photo: Mason McKenzie / Rambo Wall & Ceiling Limited. Supplied November 1, 2026; installation date not confirmed."},

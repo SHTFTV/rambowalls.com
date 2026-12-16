@@ -11,6 +11,69 @@ export type BlogContent = {
 };
 
 export const BLOG_CONTENT: Record<string, BlogContent> = {
+"compare-t-bar-ceiling-quotes-vancouver-office": {
+  "intro": "Two contractors walk through the same office. One sends a price for replacing 24 stained ceiling tiles. The other prices a new ceiling across reception. Both quotes say “T-bar ceiling work” at the top. Before you compare the totals, ask each contractor where the work stops.",
+  "sections": [
+    {
+      "heading": "Draw the boundary at the doorway",
+      "paragraphs": [
+        "Imagine a Vancouver office where reception opens onto a corridor. The same white ceiling runs through both spaces. Twenty damaged panels are over the waiting area and four are around the corner. From the front desk, you can see all the way to the elevators.",
+        "If you ask for “reception only,” the four corridor panels may disappear from the estimate. Mark them separately on a floor plan. Circle the doorway where you want any change in finish to happen. Send both bidders the same marked copy.",
+        "For this example, ask for two prices. The first covers the 24 individual panels. The second covers every panel in reception plus the four damaged panels in the corridor. That gives you a price for the choice you actually have to make."
+      ]
+    },
+    {
+      "heading": "Separate the panels from the grid",
+      "paragraphs": [
+        "Look at the metal lines between the tiles. Does the quote leave them in place? An allowance for new panels tells you little about how the contractor has treated bent grid, a new partition or the trim along the perimeter.",
+        "Ask the estimator to mark any sections of grid they expect to replace. If they need a site visit before they can decide what to reuse, put that visit on your list of open questions. A blank line in a quote can be easy to mistake for work included at no charge."
+      ]
+    },
+    {
+      "heading": "Compare a sample from the front desk",
+      "paragraphs": [
+        "A white panel can look quite different beside an older tile. Ask for the manufacturer, product number, size and edge profile on each proposal. Have the contractor show you the proposed sample beside an existing panel under the office lights.",
+        "Look from the front desk and then from the entrance. If the difference bothers you, the price for replacing all the reception panels is now useful. Keep a photo of the selected sample with its label so the person placing the order knows which finish you approved."
+      ]
+    },
+    {
+      "heading": "Copy these questions into the quote request",
+      "paragraphs": [
+        "Give each bidder the same work window. For example, your building manager might allow deliveries during the day while the tenant wants work in reception to start after the last appointment. Ask how that affects the number of visits."
+      ],
+      "list": [
+        "Which rooms and panel counts are included in each price?",
+        "What stays in place, and what grid or perimeter repairs have you priced?",
+        "Who books the freight elevator, moves the reception furniture and arranges access?",
+        "Does the total cover evening labour, removal of old tiles and cleanup before opening?",
+        "How many spare panels will you leave, and where will you put them?"
+      ]
+    },
+    {
+      "heading": "Write down the decision before ordering",
+      "paragraphs": [
+        "A useful approval can be as short as “Replace all reception panels up to the corridor doorway and the four marked corridor tiles. Keep the existing grid, subject to the repairs listed in the revised quote. Use the sample approved on Tuesday.” Add the quote number, revision date and product code.",
+        "Keep the marked plan and the accepted quote together. When the building manager calls about the corridor, you can point to the four panels on the plan without reopening the entire estimate."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I compare the price per square foot?",
+      "a": "First check that both prices cover the same area, materials and work hours. A small repair visit and a full room replacement have different scopes. Compare the total for each option separately."
+    },
+    {
+      "q": "What if the original ceiling tile is discontinued?",
+      "a": "Ask for a sample of the proposed substitute and a separate price for replacing a complete visible area. Record which option you accept before placing the order."
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "See the grid before the panels in a Vancouver commercial ceiling",
+      "href": "/blog/vancouver-commercial-tbar-grid-before-panels"
+    }
+  ]
+},
 "measure-photograph-before-baffle-or-feature-wall": {
   "intro": "A baffle or a feature wall is easier to discuss when the room is already on record. Ceiling height, a doorway that has to stay, and what is already on the wall change the questions an installer can answer. Send those records with the enquiry. These are questions for the installer. They are not instructions for electrical work, structural changes, or deciding whether a wall carries a load.",
   "sections": [
