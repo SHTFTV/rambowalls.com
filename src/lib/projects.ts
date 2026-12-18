@@ -1,4 +1,4 @@
-import batch3 from './october-26-batch3-projects.json';
+import stories from './updated-project-stories';
 export const PROJECT_CATEGORIES = [
   "Acoustic panels",
   "Suspended & T-bar ceilings",
@@ -616,12 +616,13 @@ export const PROJECT_PHOTOS: ProjectPhoto[] = [
     "credit": "Mason McKenzie / Rambo Wall & Ceiling Limited"
   }
 ,
-  ...batch3.flatMap(p=>p.photos.map(photo=>({...photo,category:p.category as ProjectCategory,project:p.title,title:p.title,location:p.location,projectUrl:`/project/${p.slug}`}))),
+
   ...OCTOBER_21_PROJECT_PHOTOS,
   ...RECENT_PROJECT_PHOTOS,
   ...FEATURED_PROJECT_PHOTOS,
   ...BEATTY_PROJECT_PHOTOS,
   ...RWC_ARCHIVE_PHOTOS,
+  ...stories.flatMap(p=>p.photos.map(photo=>({...photo,category:p.category as ProjectCategory,project:p.title,title:p.title,location:p.location,projectUrl:`/project/${p.slug}`}))),
 ].filter((photo) => {
   if (REPEATED_GALLERY_SOURCES.has(photo.src) || seenGallerySources.has(photo.src)) return false;
   seenGallerySources.add(photo.src);

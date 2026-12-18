@@ -1,4 +1,4 @@
-import stories from "../lib/updated-project-stories";
+import {searchProjects,hivePath} from "../lib/project-search";
 import { pageCard } from "../lib/page-cards";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
@@ -93,20 +93,21 @@ export const Route = createFileRoute("/projects")({
   component: ProjectsPage,
 });
 
-const projectGroups = ["Restaurants", "Office build-outs", "Retail & customer spaces", "Schools & laboratories", "Specialty ceilings & interiors", "Construction archive"];
-
 type Filter = "All work" | ProjectCategory;
 
 function ProjectsPage() {
   const [filter, setFilter] = useState<Filter>("All work");
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
+  const [query,setQuery]=useState("");
+  const {active,results:stories,showHive,groups:projectGroups,matchedPhotos}=useMemo(()=>searchProjects(query),[query]);
+  const count=stories.length+Number(showHive);
   const visiblePhotos = useMemo(
     () =>
       filter === "All work"
-        ? PROJECT_PHOTOS
-        : PROJECT_PHOTOS.filter((photo) => photo.category === filter),
-    [filter],
+        ? matchedPhotos
+        : matchedPhotos.filter((photo) => photo.category === filter),
+    [filter,matchedPhotos],
   );
 
   const selectedPhoto = selectedIndex === null ? null : visiblePhotos[selectedIndex];
@@ -151,27 +152,30 @@ function ProjectsPage() {
             REAL RWC PROJECTS
           </p>
           <h1 className="mt-2 max-w-4xl text-5xl leading-none sm:text-7xl">Project gallery</h1>
-          <figure className="mt-8 max-w-4xl"><img src="/projects/club-champion/drywall-wide.webp" alt="Drywall partitions during Rambo’s Club Champion tenant improvement scope in Surrey." width="1800" height="1013" className="w-full rounded-lg" /><figcaption className="mt-2 text-xs text-muted-foreground">Club Champion framing and drywall work in Surrey. Photo: Mason McKenzie / Rambo Wall &amp; Ceiling Limited.</figcaption></figure>
-          <p className="mt-5 max-w-3xl text-base text-muted-foreground sm:text-lg">
-            Choose a project below for its video, photographs and story, or expand the full photo collection at the bottom of this page. Project names and locations are shown only where they have been confirmed.
-          </p>
+          <div role="search" aria-label="Project gallery" className="mt-6 max-w-3xl">
+            <label htmlFor="project-search" className="block font-semibold">Search projects and photos</label>
+            <div className="mt-2 flex items-center gap-3">
+              <input type="search" id="project-search" value={query} onChange={e=>{setQuery(e.target.value);changeFilter("All work")}} placeholder="Try The Hive, Langley or drywall" className="w-full min-w-0 rounded-lg border border-border bg-background px-4 py-3 text-base text-foreground focus-visible:outline-2 focus-visible:outline-offset-2"/>
+              {query&&<button type="button" className="px-2 py-3 font-semibold underline" onClick={()=>{setQuery("");changeFilter("All work");document.getElementById("project-search")?.focus()}}>Clear</button>}
+            </div>
+            <p role="status" className="mt-3 text-sm text-muted-foreground">{count} {count===1?"project record":"project records"} · {matchedPhotos.length>0?<a className="underline" href="#all-project-photos" onClick={()=>document.getElementById("all-project-photos")?.setAttribute("open","")}>{matchedPhotos.length} {matchedPhotos.length===1?"photo":"photos"}</a>:"0 photos"}</p>
+            {active&&!count&&!matchedPhotos.length&&<p className="mt-4">No matches. Try a shorter project name, city or material.</p>}
+          </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16" aria-labelledby="project-stories-heading">
-        <p className="text-sm uppercase tracking-widest text-muted-foreground">REAL WORK. RAMBO WORK.</p>
-        <h2 id="project-stories-heading" className="mt-2 text-4xl sm:text-5xl">See the project. Meet the detail.</h2>
-        <p className="mt-4 max-w-3xl text-lg text-muted-foreground">Explore {stories.filter(p=>!p.isArchive).length} documented project stories, plus our construction detail archive. Each opens with project photographs and an account of the work. Selected records also include a silent photo montage. Browse restaurants, office build-outs, retail spaces, schools and specialty interiors.</p>
-        <a href="/blog/the-hive-langley-drywall-installation-finishing" className="mt-8 grid items-center overflow-hidden rounded-lg border border-border sm:grid-cols-2"><img src="/projects/hive-langley/curved-recess.jpg" alt="Broad recessed wall with two rounded upper corners at The Hive in Langley." width="2000" height="1126" className="w-full h-auto" /><div className="p-6"><p className="text-sm uppercase tracking-widest">Langley · December 16, 2026</p><h3 className="mt-2 text-3xl">The Hive</h3><p className="mt-3">Drywall installation and finishing around arched openings and a curved recess.</p><p className="mt-4 underline">View all eight progress photos →</p></div></a>
+      <section hidden={count===0} className="mx-auto max-w-7xl px-4 py-8 sm:px-6" aria-labelledby="project-stories-heading">
+        <h2 id="project-stories-heading" className="text-3xl sm:text-4xl">{active?"Search results":"Project stories and archives"}</h2>
+        {showHive && <a href={hivePath} className="mt-8 grid items-center overflow-hidden rounded-lg border border-border sm:grid-cols-2"><img src="/projects/hive-langley/curved-recess.jpg" alt="Broad recessed wall with two rounded upper corners at The Hive in Langley." width="2000" height="1126" className="w-full h-auto" /><div className="p-6"><p className="text-sm uppercase tracking-widest">Langley · December 16, 2026</p><h3 className="mt-2 text-3xl">The Hive</h3><p className="mt-3">Drywall installation and finishing around arched openings and a curved recess.</p><p className="mt-4 underline">View all eight progress photos →</p></div></a>}
         <nav aria-label="Browse project types" className="mt-6 flex flex-wrap gap-3">{projectGroups.map(group=><a key={group} className="rounded-full border border-border px-4 py-3 font-semibold text-sm" href={`#${group.toLowerCase().replace(/[^a-z]+/g,'-')}`}>{group} ↓</a>)}</nav>
         {projectGroups.map(group=><section key={group} id={group.toLowerCase().replace(/[^a-z]+/g,'-')} className="mt-14 scroll-mt-32"><div className="border-l-4 border-[var(--brand)] pl-5"><p className="text-xs uppercase tracking-widest text-muted-foreground">{stories.filter(p=>p.group===group).length} project records</p><h3 className="mt-2 text-3xl sm:text-4xl">{group}</h3></div>
         <div className="mt-8 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">{stories.filter(project=>project.group===group).map(project=><article key={project.slug} className="overflow-hidden rounded-xl border border-border bg-card"><a href={`/project/${project.slug}`}><img src={project.hero} alt={project.photos[0].alt} width="900" height="650" loading="lazy" className="h-64 w-full object-contain bg-black/5" /></a><div className="p-5"><p className="text-xs uppercase tracking-wider text-muted-foreground">{project.isArchive?'Archive collection':project.location==='Location not recorded'?'Project record':project.location}</p><h4 className="text-2xl mt-2"><a href={`/project/${project.slug}`}>{project.title}</a></h4><p className="mt-3 text-sm text-muted-foreground">{project.description}</p><a className="mt-5 inline-block font-bold underline" href={`/project/${project.slug}${project.video?"#project-video":"#project-images"}`}>{project.video?"Watch collage · photos & story →":"Photos & project story →"}</a><p className="mt-3 text-xs text-muted-foreground">Photos: Mason McKenzie / Rambo</p></div></article>)}</div></section>)}
       </section>
-      <details className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16" id="all-project-photos">
+      <details hidden={active&&!matchedPhotos.length} key={active?"matches":"browse"} open={active} className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16" id="all-project-photos" style={{scrollMarginTop:"7rem"}}>
         <summary className="cursor-pointer rounded-lg border border-border bg-card px-5 py-4 text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2">
-          Browse all {PROJECT_PHOTOS.length} photos
+          {active?"Matching photos":"Browse all photos"} ({matchedPhotos.length})
         </summary>
-        <p className="my-5 text-sm text-muted-foreground">The full photo collection from the projects above, including additional angles and construction details.</p>
+        <p className="my-5 text-sm text-muted-foreground">Filter the photo collection by trade or open a photograph for a closer look.</p>
         <div className="flex flex-wrap gap-2" aria-label="Filter project photos">
           {(["All work", ...PROJECT_CATEGORIES] as Filter[]).map((item) => (
             <button
